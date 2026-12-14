@@ -1,0 +1,1 @@
+shared_buffers = {{ (ansible_facts['memtotal_mb'] | int) // 4 }}MB

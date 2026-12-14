@@ -1,0 +1,10 @@
+---
+- name: Create memory configuration
+  hosts: web1
+  gather_facts: true
+  tasks:
+    - name: Generate pg-memory.conf
+      ansible.builtin.template:
+        src: templates/pg-memory.conf.j2
+        dest: /home/ansible/pg-memory.conf
+        mode: '0644'
